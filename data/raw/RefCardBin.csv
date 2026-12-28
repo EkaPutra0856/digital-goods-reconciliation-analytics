@@ -1,0 +1,5 @@
+BinPrefix,NetworkName,IssuerGroup,Notes
+999901,NET_DEBIT_ALPHA,CORE_ISSUER,Primary masked debit BIN
+999902,NET_DEBIT_BETA,CORE_ISSUER,Secondary masked debit BIN
+888801,NET_PARTNER_REF,EXTERNAL_REF,Postpaid partner reference prefix
+770001,ERR_CORRUPT_PFX,ANOMALY,Corrupted prefix observed in INC-001

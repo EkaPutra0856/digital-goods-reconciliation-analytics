@@ -1,0 +1,5 @@
+txn_date,module_name,comparable_txns,core_total_fee_idr,partner_total_fee_idr,fee_variance_idr,null_fee_rows,zero_fee_rows,fee_anomaly_pct
+2026-10-14,TelcoAggA,372,790000,0,790000,200,372,100.0
+2026-10-15,TelcoAggA,408,860500,0,860500,218,408,100.0
+2026-10-16,TelcoAggA,413,872000,0,872000,221,413,100.0
+2026-10-17,TelcoAggA,416,879500,0,879500,230,416,100.0

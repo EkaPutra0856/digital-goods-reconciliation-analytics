@@ -1,0 +1,35 @@
+data_date,module_name,entity,step_order,flag_done,rows_processed,note
+2026-10-20,TelcoAggA,ParseFile,3,0,407,Conversion failed: 12 non-numeric SequenceNumber rows & 2 NULL-date trailers in STL_TelcoAggA_20261020.csv
+2026-10-20,TelcoAggA,UpdatePartnerAgg,4,,0,TUNDA: waiting for ParseFile
+2026-10-20,TelcoAggA,MasterCoreVsPartner,5,0,0,Halted — non-numeric SequenceNumber pending cleanup
+2026-10-20,TelcoAggA,CreateSummary,6,,0,TUNDA: waiting for MasterCoreVsPartner
+2026-10-20,TelcoAggA,CreateSummaryData,7,,0,TUNDA: waiting for CreateSummary
+2026-10-21,TelcoAggA,ParseFile,3,,372,TUNDA: blocked by unresolved upstream batch error on 2026-10-20
+2026-10-21,TelcoAggA,UpdatePartnerAgg,4,,0,TUNDA: waiting for ParseFile
+2026-10-21,TelcoAggA,MasterCoreVsPartner,5,0,0,Halted — non-numeric SequenceNumber pending cleanup
+2026-10-21,TelcoAggA,CreateSummary,6,,0,TUNDA: waiting for MasterCoreVsPartner
+2026-10-21,TelcoAggA,CreateSummaryData,7,,0,TUNDA: waiting for CreateSummary
+2026-10-22,TelcoAggA,ParseFile,3,,388,TUNDA: blocked by unresolved upstream batch error on 2026-10-20
+2026-10-22,TelcoAggA,UpdatePartnerAgg,4,,0,TUNDA: waiting for ParseFile
+2026-10-22,TelcoAggA,MasterCoreVsPartner,5,0,0,Halted — non-numeric SequenceNumber pending cleanup
+2026-10-22,TelcoAggA,CreateSummary,6,,0,TUNDA: waiting for MasterCoreVsPartner
+2026-10-22,TelcoAggA,CreateSummaryData,7,,0,TUNDA: waiting for CreateSummary
+2026-10-30,TelcoDirectB,GetFTP,2,,0,TUNDA: Partner SFTP file missing at SLA cutoff; arrived 2026-11-02 14:20
+2026-10-30,TelcoDirectB,ParseFile,3,,0,TUNDA: waiting for upstream step 2
+2026-10-30,TelcoDirectB,UpdatePartnerAgg,4,,0,TUNDA: waiting for upstream step 3
+2026-10-30,TelcoDirectB,MasterCoreVsPartner,5,,0,TUNDA: waiting for upstream step 4
+2026-10-30,TelcoDirectB,CreateSummary,6,,0,TUNDA: waiting for upstream step 5
+2026-10-30,TelcoDirectB,CreateSummaryData,7,,0,TUNDA: waiting for upstream step 6
+2026-10-31,TelcoDirectB,GetFTP,2,,0,TUNDA: Partner SFTP file missing at SLA cutoff; arrived 2026-11-02 14:20
+2026-10-31,TelcoDirectB,ParseFile,3,,0,TUNDA: waiting for upstream step 2
+2026-10-31,TelcoDirectB,UpdatePartnerAgg,4,,0,TUNDA: waiting for upstream step 3
+2026-10-31,TelcoDirectB,MasterCoreVsPartner,5,,0,TUNDA: waiting for upstream step 4
+2026-10-31,TelcoDirectB,CreateSummary,6,,0,TUNDA: waiting for upstream step 5
+2026-10-31,TelcoDirectB,CreateSummaryData,7,,0,TUNDA: waiting for upstream step 6
+2026-11-01,TelcoDirectB,GetFTP,2,,0,TUNDA: Partner SFTP file missing at SLA cutoff; arrived 2026-11-02 14:20
+2026-11-01,TelcoDirectB,ParseFile,3,,0,TUNDA: waiting for upstream step 2
+2026-11-01,TelcoDirectB,UpdatePartnerAgg,4,,0,TUNDA: waiting for upstream step 3
+2026-11-01,TelcoDirectB,MasterCoreVsPartner,5,,0,TUNDA: waiting for upstream step 4
+2026-11-01,TelcoDirectB,CreateSummary,6,,0,TUNDA: waiting for upstream step 5
+2026-11-01,TelcoDirectB,CreateSummaryData,7,,0,TUNDA: waiting for upstream step 6
+2026-11-23,TelcoAggA,GetCoreHist,1,0,249,Connection timeout at batch 65%; 140 core rows missed

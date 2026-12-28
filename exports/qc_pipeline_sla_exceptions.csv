@@ -1,0 +1,8 @@
+data_date,module_name,total_steps,done_steps,failed_steps,tunda_skipped_steps,blocked_chain,root_error_note
+2026-10-20,TelcoAggA,7,2,2,3,ParseFile:FAIL -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:FAIL -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for ParseFile
+2026-10-21,TelcoAggA,7,2,1,4,ParseFile:TUNDA -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:FAIL -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for ParseFile
+2026-10-22,TelcoAggA,7,2,1,4,ParseFile:TUNDA -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:FAIL -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for ParseFile
+2026-10-30,TelcoDirectB,7,1,0,6,GetFTP:TUNDA -> ParseFile:TUNDA -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:TUNDA -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for upstream step 6
+2026-10-31,TelcoDirectB,7,1,0,6,GetFTP:TUNDA -> ParseFile:TUNDA -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:TUNDA -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for upstream step 6
+2026-11-01,TelcoDirectB,7,1,0,6,GetFTP:TUNDA -> ParseFile:TUNDA -> UpdatePartnerAgg:TUNDA -> MasterCoreVsPartner:TUNDA -> CreateSummary:TUNDA -> CreateSummaryData:TUNDA,TUNDA: waiting for upstream step 6
+2026-11-23,TelcoAggA,7,6,1,0,GetCoreHist:FAIL,Connection timeout at batch 65%; 140 core rows missed

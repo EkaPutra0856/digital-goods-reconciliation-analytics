@@ -1,0 +1,4 @@
+channel,total_txn,volume_share_pct,total_gtv_idr,success_gtv_idr,avg_ticket_size_idr,success_rate_pct,failure_rate_pct,pending_rate_pct,avg_rt_ms
+MOBILE_APP,34836,64.0,3104510000,3003500000,89118.0,96.82,2.1,1.08,925.3
+AGENT_POS,11913,21.89,1053310000,1016260000,88417.0,96.85,2.01,1.13,926.2
+WEB_PORTAL,7683,14.11,676770000,651555000,88087.0,96.47,2.5,1.03,918.5

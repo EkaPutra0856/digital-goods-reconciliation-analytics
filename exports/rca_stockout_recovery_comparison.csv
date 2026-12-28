@@ -1,0 +1,4 @@
+period_window,total_txn,success_txn,failed_txn,out_of_stock_cnt,success_rate_pct,stockout_rate_pct,lost_gtv_stockout_idr
+1. Pre-Incident (16-17 Nov),286,274,10,4,95.8,1.4,250000
+2. During Incident (18-19 Nov),326,199,121,118,61.04,36.2,10750000
+3. Post-Incident (20-21 Nov),335,322,7,1,96.12,0.3,50000

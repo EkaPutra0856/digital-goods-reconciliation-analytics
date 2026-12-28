@@ -1,0 +1,3 @@
+# Optional dependency for regenerating exports/Digital_Goods_QC_Reconciliation_Report.xlsx
+# (generate_dataset.py, run_analysis_and_export.py, and build_dashboard_html.py use Python stdlib only.)
+openpyxl>=3.1.0

@@ -1,0 +1,28 @@
+# Generated SQLite database (rebuild via: python scripts/generate_dataset.py)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archives & local secrets
+*.zip
+.env
+.env.*
+
+# OS & office temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*.xlsx
+*.bak
+*.log

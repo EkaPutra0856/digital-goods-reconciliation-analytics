@@ -1,0 +1,4 @@
+txn_date,module_name,core_txn_cnt,partner_raw_cnt,partner_unique_cnt,net_row_delta,delta_pct,duplicate_reload_rows,gross_amt_delta_idr,control_total_diagnosis
+2026-10-26,TelcoAggA,472,318,318,-154,-32.63,0,8586000,PARTNER_FILE_TRUNCATED
+2026-11-23,TelcoAggA,249,388,388,139,55.82,0,-7865000,CORE_EXTRACTION_GAP
+2026-11-04,TelcoAggA,400,608,400,0,0.0,208,-11527000,DUPLICATE_INGESTION (Partner Reload)

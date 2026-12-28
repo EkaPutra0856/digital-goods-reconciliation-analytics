@@ -1,0 +1,13 @@
+txn_date,module_name,time_window,gateway_success_txns,cutoff_unmatch_cnt,total_unmatch_core_cnt,unmatch_rate_pct
+2026-11-06,TelcoDirectB,DAYTIME (<20:00),167,0,0,0.0
+2026-11-06,TelcoDirectB,EVENING (>=20:00),30,0,0,0.0
+2026-11-07,TelcoDirectB,DAYTIME (<20:00),171,0,0,0.0
+2026-11-07,TelcoDirectB,EVENING (>=20:00),34,0,1,2.94
+2026-11-08,TelcoDirectB,DAYTIME (<20:00),155,0,0,0.0
+2026-11-08,TelcoDirectB,EVENING (>=20:00),27,0,0,0.0
+2026-11-09,TelcoDirectB,DAYTIME (<20:00),176,0,1,0.57
+2026-11-09,TelcoDirectB,EVENING (>=20:00),36,36,36,100.0
+2026-11-10,TelcoDirectB,DAYTIME (<20:00),160,0,0,0.0
+2026-11-10,TelcoDirectB,EVENING (>=20:00),31,31,31,100.0
+2026-11-11,TelcoDirectB,DAYTIME (<20:00),191,0,1,0.52
+2026-11-11,TelcoDirectB,EVENING (>=20:00),31,0,0,0.0

@@ -1,0 +1,4 @@
+module_name,total_txn,total_gtv_idr,success_txn,failed_txn,pending_txn,success_rate_pct,failure_rate_pct,pending_rate_pct,stockout_txn,timeout_txn,avg_rt_ms,fee_revenue_idr,qty_match,qty_unmatch_core,qty_unmatch_partner,clean_match_rate_pct,double_match_rows,fee_diff_idr
+TelcoDirectB,12781,2017950000,12375,255,151,96.82,2.0,1.18,47,128,933.8,36931000,11461,914,897,86.35,0,0
+TelcoAggA,25519,1443240000,24895,390,234,97.55,1.53,0.92,93,198,902.0,52461500,23335,1420,1357,89.37,208,3402000
+VoucherHubC,16132,1373400000,15409,517,206,95.52,3.2,1.28,217,198,952.9,36619000,15353,56,18,99.52,0,0

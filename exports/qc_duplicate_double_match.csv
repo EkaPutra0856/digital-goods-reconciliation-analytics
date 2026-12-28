@@ -1,0 +1,2 @@
+txn_date,module_name,duplicated_core_ids,excess_partner_rows,overpayment_risk_idr,max_files_per_txn,files_involved
+2026-11-04,TelcoAggA,208,208,11530000,2,"STL_TelcoAggA_20261104.csv,STL_TelcoAggA_20261104_RELOAD.csv"

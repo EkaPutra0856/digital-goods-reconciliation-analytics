@@ -1,0 +1,6 @@
+ID,IDFeature,Module,OrderExecute,Source1Table,Source2Table,Source1KeyJoinCol1,Source2KeyJoinCol1,Source1KeyJoinCol2,Source2KeyJoinCol2,Source1KeyJoinCol3,Source2KeyJoinCol3,Source1KeyJoinCol4,Source2KeyJoinCol4,Source1DataDateCol,Source1UpdateCol1,Source2UpdateData1,EnforceUnique1to1,Note
+4601,46,TelcoAggA,1,PartnerAgg,RefFee,FeatureCode,FeatureCode,Amount,Denom,,,,,BookDate,SurchargeFee/AdminFee,RefFee.SurchargeFee/AdminFee,1,Fee enrichment (INC-002 occurred when BookDate ran NULL)
+4801,48,TelcoAggA,1,MasterCore,PartnerAgg,TxnDate,TxnDate,SequenceNumber,SequenceNumber,DebitAcct,CardToken,DebitAmt,Amount,TxnDate,FlagMatch,1,0,Primary match rule (EnforceUnique1to1=0 allowed INC-006 double match)
+5201,52,TelcoDirectB,1,MasterCore,PartnerAgg,TxnDate,TxnDate,SequenceNumber,SequenceNumber,DebitAcct,CardToken,DebitAmt,Amount,TxnDate,FlagMatch,1,1,Primary match rule (failed for INC-008 15-digit vs 12-digit)
+5202,52,TelcoDirectB,2,MasterCore,PartnerAgg,TxnDate,TxnDate,SequenceNumber,SequenceNumber,PhoneToken,PhoneToken,DebitAmt,Amount,TxnDate,FlagMatch,1,1,Proposed secondary fallback rule for Postpaid API drift
+6101,61,VoucherHubC,1,MasterCore,PartnerAgg,TxnDate,TxnDate,SequenceNumber,SequenceNumber,DebitAcct,CardToken,DebitAmt,Amount,TxnDate,FlagMatch,1,1,Primary VoucherHubC match rule

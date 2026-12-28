@@ -1,0 +1,2 @@
+total_txn,success_txn,failed_txn,pending_txn,success_rate_pct,failure_rate_pct,pending_rate_pct,total_gtv_idr,success_gtv_idr,failed_gtv_idr,pending_gtv_idr,est_fee_revenue_idr,avg_success_rt_ms,qty_match,qty_unmatch_core,qty_unmatch_partner,clean_recon_match_pct,double_match_cnt,total_fee_diff_idr,pipeline_on_time_pct
+54432,52679,1162,591,96.78,2.13,1.09,4834590000,4671315000,106095000,57180000,126011500,794.8,50149,2390,2272,91.49,208,3402000,97.3
