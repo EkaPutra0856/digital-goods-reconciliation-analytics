@@ -84,6 +84,8 @@ digital-goods-reconciliation-analytics/
 ├── dashboard/
 │   └── index.html                                   # Dashboard BI interaktif (100% offline)
 └── docs/
+    ├── USER_GUIDE.md                                # Panduan lengkap penggunaan & tangkapan layar
+    ├── screenshots/                                 # 7 tangkapan layar dashboard & repositori
     ├── CASE_STUDY_RCA.md                            # Laporan investigasi & rekomendasi lintas tim (ID)
     └── BI_DASHBOARD_GUIDE.md                        # Panduan rebuild di Looker Studio / Power BI
 ```
@@ -107,6 +109,12 @@ python scripts/build_dashboard_html.py
 ```
 
 Buka `dashboard/index.html` langsung di browser (tanpa server/internet) atau `exports/Digital_Goods_QC_Reconciliation_Report.xlsx` di Excel.
+
+## Panduan Penggunaan & Preview Dashboard
+
+Lihat panduan langkah demi langkah beserta 7 tangkapan layar lengkap di **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**.
+
+![Preview Dashboard Executive Overview](docs/screenshots/01_dashboard_overview_all.png)
 
 ---
 
