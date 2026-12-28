@@ -84,6 +84,7 @@ digital-goods-reconciliation-analytics/
 ├── dashboard/
 │   └── index.html                                   # Dashboard BI interaktif (100% offline)
 └── docs/
+    ├── Panduan_Lengkap_ReconPortal_EkaPutra.pdf     # Panduan lengkap + 7 screenshot (PDF 10 hal.)
     ├── USER_GUIDE.md                                # Panduan lengkap penggunaan & tangkapan layar
     ├── screenshots/                                 # 7 tangkapan layar dashboard & repositori
     ├── CASE_STUDY_RCA.md                            # Laporan investigasi & rekomendasi lintas tim (ID)
@@ -112,7 +113,7 @@ Buka `dashboard/index.html` langsung di browser (tanpa server/internet) atau `ex
 
 ## Panduan Penggunaan & Preview Dashboard
 
-Lihat panduan langkah demi langkah beserta 7 tangkapan layar lengkap di **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**.
+Lihat panduan langkah demi langkah beserta 7 tangkapan layar lengkap di **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)** atau unduh versi siap cetak **[docs/Panduan_Lengkap_ReconPortal_EkaPutra.pdf](docs/Panduan_Lengkap_ReconPortal_EkaPutra.pdf)** (10 halaman).
 
 ![Preview Dashboard Executive Overview](docs/screenshots/01_dashboard_overview_all.png)
 

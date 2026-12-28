@@ -2,6 +2,7 @@
 
 - **Penyusun:** Eka Putra
 - **Repository:** `https://github.com/EkaPutra0856/digital-goods-reconciliation-analytics`
+- **Versi PDF (10 halaman):** [`Panduan_Lengkap_ReconPortal_EkaPutra.pdf`](Panduan_Lengkap_ReconPortal_EkaPutra.pdf)
 - **Dataset:** 100% sintetis (`54.432` transaksi, periode 1 Okt – 29 Nov 2026)
 
 Panduan ini menjelaskan langkah penggunaan repositori **Digital Goods Transaction Monitoring, Reconciliation & RCA Analytics** dari awal hingga selesai — mulai dari mengunduh proyek, membuka dashboard BI interaktif, menggunakan setiap tab & filter, menjalankan ulang pipeline SQL/Python, membuka laporan Excel QC, hingga menayangkan dashboard secara publik melalui **GitHub Pages**.
